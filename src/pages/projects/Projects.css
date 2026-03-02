@@ -1,0 +1,19 @@
+.projects-page h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-weight: normal;
+}
+
+.projects-description {
+  color: #666;
+  margin: 0 0 2rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
